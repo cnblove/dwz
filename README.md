@@ -57,6 +57,10 @@ D1 存数据、KV 做缓存、R2 放素材，全在 Cloudflare 免费额度内�
 与 [CNB 流水线](docs/DEPLOY.md#方式三cnb-流水线自动部署) 效果一样，
 完整步骤（含自定义域名、常见排错）见 **[docs/DEPLOY.md](docs/DEPLOY.md)**。
 
+只想跑在 Cloudflare 上的话，上面的三种方式就够了。想了解换别的免费平台要改什么、
+改动量多大，见 **[docs/PORTABILITY.md](docs/PORTABILITY.md)**（可移植性盘点：真实耦合点、
+候选平台排队、改造清单）。
+
 ## 演示
 
 线上演示环境：**<https://dwz-api.1007479270.workers.dev>**
